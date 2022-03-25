@@ -1,4 +1,4 @@
-Welcome to the reactionfirst-bot wiki!
+Welcome to the Reactionator bot wiki!
 
 This provides a rundown of just about anything you need with the bot. Use the navigation bar to the right to view the guides here.
 
