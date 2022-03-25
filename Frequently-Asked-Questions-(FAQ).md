@@ -4,15 +4,15 @@ Common questions with answers to each of them.
 
 If someone got their hands on your bot token, they can use it to abuse the permissions that it has, especially if you make it an administrator.
 
-### Running `index.mjs` told me the file couldn't be found!
+### Running `index.js` told me the file couldn't be found!
 
 You need to be in the folder that has all the bot code.
 
-### `index.mjs` said that the file `.env` wasn't found!
+### `index.js` said that the file `.env` wasn't found!
 
 You most likely didn't remove the `.txt` extension from the file. [Enable file extensions in Explorer](https://www.howtogeek.com/205086/beginner-how-to-make-windows-show-file-extensions/) and then rename the file, removing the `.txt` at the end.
 
-### Running `deploy.mjs` didn't register the commands!
+### Running `deploy.js` didn't register the commands!
 
 Follow step 3 and read the instructions more carefully.
 
@@ -44,6 +44,6 @@ Install them. You can click on the blue text if it asks for anything to be insta
 
 Install the [DotENV syntax support](https://marketplace.visualstudio.com/items?itemName=mikestead.dotenv) extension.
 
-## I have another issue that isn't answered here!
+### I have another issue that isn't answered here!
 
 Post an issue on this repository's issue tracker. You need a GitHub account to do so.
