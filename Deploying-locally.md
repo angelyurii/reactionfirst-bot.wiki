@@ -1,7 +1,5 @@
 It's recommended to use Linux or macOS because of the better support for git and node that it has. However, if you are on Windows, **install [Windows Subsystem for Linux](https://docs.microsoft.com/en-us/windows/wsl/install)**.
 
-## **MAKE SURE YOU HAVE READ ALL THE STEPS LISTED HERE WHILE SETTING UP THE BOT. ONE MISSED STEP WILL RETURN ERRORS.**
-
 ### 0) Set up the bot
 
 Before we even install anything, we need to create the bot application. Go to [Discord's developer page](https://discord.com/developers), sign in to your Discord account, and create an application. The button will be located at the top right of the webpage next to your user icon:
@@ -23,7 +21,7 @@ Next, we need the bot token. Go to the **Bot** tab, and underneath the bot usern
 
 ![Steps showing how to get your bot token.](https://i.vgy.me/9DxQyg.png)
 
-## **DO NOT EVER SHARE YOUR BOT TOKEN WITH ANYONE; THIS IS YOUR ONLY WARNING. I AM NOT RESPONSIBLE FOR ANY DAMAGE CAUSED BECAUSE OF YOU LEAKING THE TOKEN. IF YOU ACCIDENTALLY LEAK IT, REGENERATE IT IMMEDIATELY.**
+# **DO NOT EVER SHARE YOUR BOT TOKEN WITH ANYONE; THIS IS YOUR ONLY WARNING. I AM NOT RESPONSIBLE FOR ANY DAMAGE CAUSED BECAUSE OF YOU LEAKING THE TOKEN. IF YOU ACCIDENTALLY LEAK IT, REGENERATE IT IMMEDIATELY.**
 
 ### 1) Install git and Node
 
@@ -93,7 +91,7 @@ CLIENTID=bot-user-id
 All we have to do now is get the bot running. Since this is the first time we're running the bot, we need to deploy the slash commands:
 
 ```sh
-node deploy.mjs
+node deploy.js
 ```
 
 If you get a line saying `Registered application commands`, then you're all set. If not, check to make sure your configuration files are set up properly.
@@ -105,7 +103,7 @@ Every time you make a new slash command, you need to re-run this file to add it.
 The moment you've been waiting for - getting the bot up and running. Every time you need to run the bot, enter the folder that the bot is in and run this command:
 
 ```sh
-node index.mjs
+node index.js
 ```
 
 If you get an error showing the file was not found, make sure you're in the right folder. Do your research if you need to fix it.
