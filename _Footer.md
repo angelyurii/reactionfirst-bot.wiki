@@ -1,1 +1,1 @@
-Written with 💜 by [Box Supremacy](https://box.lol)
+Written with 💜 by [nullPasswd](https://github.com/nullpasswd)
