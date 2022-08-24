@@ -1,5 +1,3 @@
-Common questions with answers to each of them.
-
 ### Why should I never share my token?
 
 If someone got their hands on your bot token, they can use it to abuse the permissions that it has, especially if you make it an administrator.
@@ -18,23 +16,19 @@ Follow step 3 and read the instructions more carefully.
 
 ### Invalid token!
 
-Re-read step 3.
+[Re-read step 3.](https://github.com/nullpasswd/reactionfirst-bot/wiki/Deploying-locally#3-create-the-configuration-file)
 
 ### I got an invalid module error when running one of the files!
 
-Re-read step 2.
-
-### Why is this project considered public domain?
-
-I don't care if you use this project for whatever you desire. Imagine providing open-source if I had a problem with others using it.
+[Re-read the last part of step 2.](https://github.com/nullpasswd/reactionfirst-bot/wiki/Deploying-locally#2-clone-repository-and-install-node-packages)
 
 ### I want to contribute to this project!
 
-Fork the project and make your own spin on it. I couldn't care less. Ten bucks say I probably won't accept merge requests for minor additions.
+Fork the project and make your own spin on it. Seriously, I'm cool with it!
 
 ### Will you respond to pull/merge requests?
 
-Unless it is a major security vulnerability, no.
+As long as they follow proper pull-requesting etiquette, I usually accept pull requests, unless the code doesn't work or deviates from the purpose of this project.
 
 ### Running one of the commands in the steps above gave me a “command not found” error!
 
